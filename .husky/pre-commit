@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+echo "🔍 Running Quality Gates (pre-commit)..."
+echo "📝 Checking code style..."
+./node_modules/.bin/eslint . || { echo "❌ ESLint failed!"; exit 1; }
+echo "🔧 Checking TypeScript syntax..."
+./node_modules/.bin/tsc --noEmit || { echo "❌ TypeScript error!"; exit 1; }
+echo "✅ Pre-commit gates passed!"
