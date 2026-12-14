@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { add, subtract, multiply, divide, isEven, factorial } from './math.js'
 
+
 describe('math', () => {
   describe('add', () => {
     it('should add two numbers', () => {
